@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-winter-offwhite: #E2E8F0;
+  --color-winter-navy: #0F172A;
+  --color-winter-blue: #2563EB;
+  --color-winter-light-blue: #60A5FA;
+  --color-winter-white: #F1F5F9;
+}
+
+@layer base {
+  body {
+    @apply bg-winter-offwhite text-winter-navy font-sans antialiased;
+  }
+}
+
+.technical-grid {
+  background-size: 40px 40px;
+  background-image: radial-gradient(circle, #0F172A10 1px, transparent 1px);
+}
+
+.section-divider {
+  @apply border-t border-winter-navy/10 my-12;
+}
+
+.gpa-card {
+  @apply p-6 bg-winter-white border border-winter-navy/5 rounded-xl shadow-sm transition-all hover:shadow-md hover:border-winter-blue/20;
+}
+
+.skill-tag {
+  @apply px-3 py-1 bg-winter-navy text-white text-xs font-mono uppercase tracking-wider rounded-full;
+}
